@@ -1,0 +1,151 @@
+﻿{
+  "app": {
+    "title": "PitchLab",
+    "subtitle": "Tuning Exploration Lab",
+    "tagline": "Journey through millennia to hear the evolution of musical tuning"
+  },
+  "nav": {
+    "timeline": "Tuning History",
+    "visualizer": "Pitch Visualizer",
+    "about": "About"
+  },
+  "timeline": {
+    "title": "History of Musical Tuning",
+    "subtitle": "From Pythagoras to Equal Temperament — 2,500 years of sonic exploration",
+    "periods": {
+      "pythagorean": {
+        "era": "c. 500 BCE",
+        "title": "Pythagorean Tuning",
+        "location": "Ancient Greece",
+        "summary": "Pythagoras discovered the mathematical relationship between string length and pitch. Using pure fifths (3:2), he derived all notes of the scale. This was humanity's first mathematical explanation of music, establishing the philosophy of 'all is number.'",
+        "details": [
+          "Pythagoras discovered through monochord experiments: a 2:1 string ratio produces an octave, 3:2 produces a perfect fifth",
+          "Starting from a root note, stacking perfect fifths generates all notes of the scale",
+          "After twelve fifths, you theoretically return to the starting note — but you're about 23.5 cents sharp: the Pythagorean comma",
+          "The Pythagorean major third (81:64) sounds 'sharper' than the just major third (5:4)"
+        ],
+        "keyRatios": [
+          { "name": "Perfect Fifth", "ratio": "3:2", "cents": 702 },
+          { "name": "Perfect Fourth", "ratio": "4:3", "cents": 498 },
+          { "name": "Major Tone", "ratio": "9:8", "cents": 204 },
+          { "name": "Major Third", "ratio": "81:64", "cents": 408 }
+        ]
+      },
+      "chinese": {
+        "era": "c. 7th-3rd century BCE",
+        "title": "San Fen Sun Yi / Twelve Lü",
+        "location": "Ancient China",
+        "summary": "Chinese scholars independently discovered a tuning method similar to Pythagorean tuning. The Guanzi records 'San Fen Sun Yi Fa': dividing a string into thirds, 'subtracting one' (losing 1/3) yields the upper fifth, 'adding one' (gaining 1/3) yields the lower fourth.",
+        "details": [
+          "San Fen Sun Yi Fa first appears in the Guanzi · Di Yuan chapter, generating the pentatonic scale",
+          "The Lü Shi Chun Qiu expanded this to the twelve-lü system: Huangzhong, Dalü, Taicu, Jiazhong, Guxi, Zhonglü, Ruibin, Linzhong, Yize, Nanlü, Wuyi, Yingzhong",
+          "Like Pythagorean tuning, twelve steps cannot close the circle — solved centuries later by Zhu Zaiyu's equal temperament",
+          "This system was intertwined with calendar-making, weights and measures, and yin-yang philosophy"
+        ],
+        "keyRatios": [
+          { "name": "Subtract 1/3 (upward fifth)", "ratio": "~3:2", "cents": 702 },
+          { "name": "Add 1/3 (downward fourth)", "ratio": "~4:3", "cents": 498 }
+        ]
+      },
+      "justIntonation": {
+        "era": "c. 1500 CE",
+        "title": "Just Intonation",
+        "location": "Renaissance Europe",
+        "summary": "With the rise of polyphonic music, the major triad (do-mi-sol) became central. Composers found the Pythagorean third too 'sharp,' so they introduced simple-ratio major thirds (5:4) and minor thirds (6:5), making chords sound purer and more consonant.",
+        "details": [
+          "The core idea: define all intervals using the smallest possible integer ratios",
+          "Major triad frequency ratios: 4:5:6; minor triad: 10:12:15",
+          "Problem: just intonation has two sizes of whole tone (9:8 and 10:9), making modulation difficult",
+          "Zarlino (1517–1590) systematically expounded just intonation theory in Le Istitutioni Harmoniche"
+        ],
+        "keyRatios": [
+          { "name": "Major Third", "ratio": "5:4", "cents": 386 },
+          { "name": "Minor Third", "ratio": "6:5", "cents": 316 },
+          { "name": "Major Tone", "ratio": "9:8", "cents": 204 },
+          { "name": "Minor Tone", "ratio": "10:9", "cents": 182 }
+        ]
+      },
+      "meantone": {
+        "era": "c. 1600–1750 CE",
+        "title": "Meantone Temperament",
+        "location": "Baroque Europe",
+        "summary": "Just intonation sounds beautiful but limits modulation. Meantone temperament is an elegant compromise: slightly narrow all perfect fifths so major thirds approach the pure 5:4, while enabling limited modulation. This was the foundation of the 'tonal music' golden age.",
+        "details": [
+          "1/4-comma meantone: each perfect fifth is narrowed by 1/4 of a syntonic comma (~5.4 cents)",
+          "Result: eight 'usable' major thirds within the octave, close to just intonation",
+          "Cost: one extremely dissonant 'wolf interval,' usually placed between G# and Eb",
+          "Bach's Well-Tempered Clavier may have been tuned to a well temperament, not modern equal temperament"
+        ],
+        "keyRatios": [
+          { "name": "Narrowed Fifth", "ratio": "~696.6 cents", "cents": 697 },
+          { "name": "Near-Just Major Third", "ratio": "~386 cents", "cents": 386 }
+        ]
+      },
+      "equalTemperament": {
+        "era": "c. 1700 CE – Present",
+        "title": "Equal Temperament",
+        "location": "Global",
+        "summary": "The octave is divided into twelve equal semitones, each with a frequency ratio of 2^(1/12) (≈1.05946). While every interval slightly 'deviates' from pure ratios, the difference is nearly imperceptible, yet grants complete freedom of modulation.",
+        "details": [
+          "Mathematical principle: semitone ratio = 2^(1/12) ≈ 1.059463094",
+          "Chinese scholar Zhu Zaiyu (1536–1611) first precisely calculated equal temperament in his New Theory of Musical Pitch",
+          "Bach's Well-Tempered Clavier (1722) demonstrated free composition in all 24 keys",
+          "Today, nearly all pianos, guitars, and fixed-pitch instruments use equal temperament",
+          "Cost: no interval (except the octave) is truly 'pure' — major thirds deviate ~14 cents, fifths ~2 cents"
+        ],
+        "keyRatios": [
+          { "name": "Semitone", "ratio": "1.0595:1", "cents": 100 },
+          { "name": "Perfect Fifth (approx)", "ratio": "1.4983:1", "cents": 700 },
+          { "name": "Major Third (approx)", "ratio": "1.2599:1", "cents": 400 },
+          { "name": "Perfect Fourth (approx)", "ratio": "1.3348:1", "cents": 500 }
+        ]
+      },
+      "modern": {
+        "era": "20th–21st Century",
+        "title": "Psychoacoustics & New Frontiers",
+        "location": "Global",
+        "summary": "Modern science reveals the psychoacoustic mechanisms behind consonance — closely tied to critical bandwidth. Meanwhile, microtonal and spectral music continue to push the boundaries of tuning systems.",
+        "details": [
+          "Helmholtz proposed in On the Sensations of Tone that beating within the critical band produces roughness",
+          "Plomp & Levelt (1965) consonance curves: interval consonance depends on frequency ratio and critical bandwidth",
+          "Modern microtonal music uses scales with more than 12 tones — such as Harry Partch's 43-tone system",
+          "Electronic music frees tuning from physical instrument constraints, enabling any tuning system"
+        ],
+        "keyRatios": []
+      }
+    }
+  },
+  "visualizer": {
+    "title": "Pitch Visualizer",
+    "subtitle": "See the differences between tuning systems with your eyes",
+    "selectTuning": "Select Tuning",
+    "playNote": "Play Note",
+    "stopNote": "Stop",
+    "baseFrequency": "Base Frequency",
+    "waveformLabel": "Waveform Comparison",
+    "spectrumLabel": "Spectrum Analysis",
+    "centsDeviation": "Cents Deviation from Equal Temperament",
+    "tunings": {
+      "pythagorean": "Pythagorean",
+      "justIntonation": "Just Intonation",
+      "equalTemperament": "Equal Temperament",
+      "meantone": "Meantone"
+    },
+    "notes": ["C", "D", "E", "F", "G", "A", "B"]
+  },
+  "about": {
+    "title": "About PitchLab",
+    "description": "PitchLab is a desktop application for exploring the beauty of musical tuning. We believe music is not only an emotional art but also a rational science. Through visualization and interactive experiences, everyone can understand the mathematics and history behind tuning.",
+    "techStack": "Tech Stack",
+    "techItems": "Electron + React + TypeScript + D3.js + Web Audio API",
+    "version": "Version 1.0.0",
+    "thanks": "Dedicated to all who love music and mathematics 🎵"
+  },
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "play": "Play",
+    "pause": "Pause",
+    "learnMore": "Learn More"
+  }
+}
